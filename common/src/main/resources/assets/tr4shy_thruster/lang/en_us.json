@@ -1,0 +1,14 @@
+{
+  "block.tr4shy_thruster.liquid_fuel_thruster": "Liquid Fuel Thruster",
+  "block.tr4shy_thruster.commercial_jet_engine": "Commercial Jet Engine",
+  "block.tr4shy_thruster.creative_thruster": "Creative Thruster",
+  "block.tr4shy_thruster.dark_carbon": "Dark Carbon",
+  "block.tr4shy_thruster.light_carbon": "Light Carbon",
+  "block.tr4shy_thruster.tilt_adapter": "Tilt Adapter",
+  "block.tr4shy_thruster.andesite_flap_bearing": "Flap Bearing",
+  "block.tr4shy_thruster.smart_flap_bearing": "Linked Flap Bearing",
+  "itemGroup.tr4shy_thruster": "Tr4shy Thruster",
+  "tr4shy_thruster.simulated_section.tr4shy_thruster": "Thrusters",
+  "tr4shy_thruster.tilt_adapter.tooltip.summary": "Redirects rotation into controlled wing tilt for downstream bearings and wing assemblies.",
+  "tr4shy_thruster.smart_flap_bearing.tooltip.summary": "Flap bearing with built-in redstone link slots for compact remote control."
+}

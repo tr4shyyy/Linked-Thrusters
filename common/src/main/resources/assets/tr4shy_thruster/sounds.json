@@ -1,0 +1,11 @@
+{
+  "thruster_loop": {
+    "sounds": [
+      {
+        "name": "tr4shy_thruster:block/thruster/thruster_loop",
+        "stream": true,
+        "attenuation_distance": 32
+      }
+    ]
+  }
+}

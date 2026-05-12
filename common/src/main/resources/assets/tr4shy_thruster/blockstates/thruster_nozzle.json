@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=down": { "model": "tr4shy_thruster:block/thruster_nozzle", "x": 90 },
+    "facing=up": { "model": "tr4shy_thruster:block/thruster_nozzle", "x": 270 },
+    "facing=north": { "model": "tr4shy_thruster:block/thruster_nozzle" },
+    "facing=south": { "model": "tr4shy_thruster:block/thruster_nozzle", "y": 180 },
+    "facing=west": { "model": "tr4shy_thruster:block/thruster_nozzle", "y": 270 },
+    "facing=east": { "model": "tr4shy_thruster:block/thruster_nozzle", "y": 90 }
+  }
+}

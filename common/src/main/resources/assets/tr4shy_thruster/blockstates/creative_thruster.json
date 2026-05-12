@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=down,powered=false": { "model": "tr4shy_thruster:block/creative_thruster_off", "x": 90 },
+    "facing=down,powered=true": { "model": "tr4shy_thruster:block/creative_thruster_on", "x": 90 },
+    "facing=up,powered=false": { "model": "tr4shy_thruster:block/creative_thruster_off", "x": 270 },
+    "facing=up,powered=true": { "model": "tr4shy_thruster:block/creative_thruster_on", "x": 270 },
+    "facing=north,powered=false": { "model": "tr4shy_thruster:block/creative_thruster_off" },
+    "facing=north,powered=true": { "model": "tr4shy_thruster:block/creative_thruster_on" },
+    "facing=south,powered=false": { "model": "tr4shy_thruster:block/creative_thruster_off", "y": 180 },
+    "facing=south,powered=true": { "model": "tr4shy_thruster:block/creative_thruster_on", "y": 180 },
+    "facing=west,powered=false": { "model": "tr4shy_thruster:block/creative_thruster_off", "y": 270 },
+    "facing=west,powered=true": { "model": "tr4shy_thruster:block/creative_thruster_on", "y": 270 },
+    "facing=east,powered=false": { "model": "tr4shy_thruster:block/creative_thruster_off", "y": 90 },
+    "facing=east,powered=true": { "model": "tr4shy_thruster:block/creative_thruster_on", "y": 90 }
+  }
+}

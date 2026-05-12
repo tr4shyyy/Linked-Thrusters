@@ -1,0 +1,11 @@
+{
+  "priority": 3000,
+  "title": {
+    "text": { "translate": "tr4shy_thruster.simulated_section.tr4shy_thruster" },
+    "background": "#aa3d1f09",
+    "color": "#ffffb35c",
+    "secondary_color": "#ffd77b1f"
+  },
+  "sprite": "simulated:banner",
+  "only_animate_on_hover": true
+}

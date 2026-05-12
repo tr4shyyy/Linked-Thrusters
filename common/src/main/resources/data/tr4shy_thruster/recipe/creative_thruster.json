@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "BCB",
+    " D "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:nether_star"
+    },
+    "B": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "tr4shy_thruster:liquid_fuel_thruster"
+    },
+    "D": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "id": "tr4shy_thruster:creative_thruster"
+  }
+}

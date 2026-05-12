@@ -1,0 +1,67 @@
+plugins {
+    id 'multiloader-loader'
+    id 'net.neoforged.moddev'
+}
+
+def commonProjectPath = project.path.count(':') > 1 ? ":${project.parent.name}:common" : ':common'
+def generatedResources = project(commonProjectPath).file("src/generated/resources")
+
+neoForge {
+    version = neoforge_version
+
+    parchment {
+        minecraftVersion = parchment_minecraft
+        mappingsVersion = parchment_version
+    }
+
+    runs {
+        configureEach {
+            systemProperty('neoforge.enabledGameTestNamespaces', mod_id)
+            ideName = "Thruster NeoForge ${it.name.capitalize()} (${project.path})"
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets.main.resources {
+    srcDir generatedResources.absolutePath
+}
+
+dependencies {
+    compileOnly(project(":simulated:common")) {
+        capabilities {
+            requireCapability "$group:simulated"
+        }
+    }
+    compileOnly(project(":offroad:common")) {
+        capabilities {
+            requireCapability "$group:offroad"
+        }
+    }
+    compileOnly(project(":aeronautics:common")) {
+        capabilities {
+            requireCapability "$group:aeronautics"
+        }
+    }
+
+    runtimeOnly(project(":simulated:neoforge")) {
+        capabilities {
+            requireCapability "$group:simulated"
+        }
+    }
+    runtimeOnly(project(":offroad:neoforge")) {
+        capabilities {
+            requireCapability "$group:offroad"
+        }
+    }
+    runtimeOnly(project(":aeronautics:neoforge")) {
+        capabilities {
+            requireCapability "$group:aeronautics"
+        }
+    }
+}

@@ -1,0 +1,47 @@
+plugins {
+    id 'multiloader-common'
+    id 'net.neoforged.moddev'
+}
+
+neoForge {
+    neoFormVersion = neo_form_version
+
+    parchment {
+        minecraftVersion = parchment_minecraft
+        mappingsVersion = parchment_version
+    }
+}
+
+dependencies {
+    compileOnly(project(":simulated:common")) {
+        capabilities {
+            requireCapability "$group:simulated"
+        }
+    }
+    compileOnly(project(":offroad:common")) {
+        capabilities {
+            requireCapability "$group:offroad"
+        }
+    }
+    compileOnly(project(":aeronautics:common")) {
+        capabilities {
+            requireCapability "$group:aeronautics"
+        }
+    }
+}
+
+configurations {
+    commonJava {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+    commonResources {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+}
+
+artifacts {
+    commonJava sourceSets.main.java.sourceDirectories.singleFile
+    commonResources sourceSets.main.resources.sourceDirectories.singleFile
+}

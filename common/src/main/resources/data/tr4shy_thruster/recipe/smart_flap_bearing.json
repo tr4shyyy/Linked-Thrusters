@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LAL",
+    " B "
+  ],
+  "key": {
+    "L": {
+      "item": "create:transmitter"
+    },
+    "A": {
+      "item": "tr4shy_thruster:andesite_flap_bearing"
+    },
+    "B": {
+      "item": "create:brass_sheet"
+    }
+  },
+  "result": {
+    "item": "tr4shy_thruster:smart_flap_bearing"
+  }
+}

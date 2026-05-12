@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.tr4shy.thruster.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": [
+    "feature.tilt_adapter.MechanicalBearingMixin",
+    "feature.tilt_adapter.SequenceContextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
